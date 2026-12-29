@@ -1,0 +1,125 @@
+/* The navigation shares a single dropdown across screen sizes. */
+#app-banner,#hamburger {display:none}
+.site-header {position:sticky;top:0;z-index:20;height:0;padding-inline:8px;transform:translateY(8px);color:white}
+.site-header nav {max-height:calc(100dvh - 16px);overflow:auto;border-radius:12px;border:1px solid transparent;scrollbar-width:thin;transition:background-color .2s}
+.site-header.scrolled {color:var(--ink)}
+.site-header.scrolled nav {background:#ffffffed;border-color:#9992;backdrop-filter:blur(16px)}
+.site-header.over-photo.scrolled {color:white}
+.site-header.over-photo.scrolled nav {background:#0a0d1199;border-color:#fff1}
+.site-header.expanded nav,.site-header.expanded .bar {background:var(--ink);color:white}
+.site-header.scrolled:not(.over-photo).expanded nav,.site-header.scrolled:not(.over-photo).expanded .bar {background:white;color:var(--ink)}
+.site-header:not(.scrolled) .bar img,.site-header.over-photo .bar img,.site-header:not(.scrolled) .menu-link img,.site-header.over-photo .menu-link img {filter:brightness(0) invert(1)}
+.bar {display:flex;align-items:center;justify-content:space-between;padding:18px 24px;max-width:1360px;margin-inline:auto;position:sticky;top:0;z-index:2}
+.brand {display:flex;align-items:center;gap:16px}
+.brand img {width:124px;height:auto}
+.brand span {border-left:1px solid #99a3ae85;padding-left:16px;font-size:13px;opacity:.82}
+.bar button {display:flex;align-items:center}
+.nav-buttons,.nav-actions {display:flex;align-items:center;font-weight:500}
+.nav-buttons {position:absolute;left:50%;transform:translateX(-50%)}
+.nav-buttons button {height:40px;padding-inline:16px}
+.nav-buttons button:hover,.nav-buttons button[aria-expanded=true],.nav-actions .login:hover {opacity:.72}
+.nav-actions {gap:24px}
+.nav-actions .register,.mobile-auth a {border-radius:9px;padding:8px 24px;background:var(--mint);color:var(--ink)}
+.nav-actions .register:hover,.mobile-auth a:hover {background:#75e2d9}
+.nav-actions .download-toggle {height:40px;border-left:1px solid #8886;padding-left:24px}
+#scrim {position:fixed;inset:0;background:#0007;backdrop-filter:blur(10px);z-index:19}
+#menu-panel {border-top:1px solid #79899838}
+.mega {max-width:1360px;margin:auto;padding-inline:24px;display:grid;grid-template-columns:25% 1fr}
+.menu-intro {padding:40px 40px 40px 0}
+.menu-intro h3,.menu-column h4 {font-size:20px;font-weight:500;margin-bottom:8px}
+.menu-intro p,.menu-link small,.promo small {opacity:.8}
+.menu-intro .btn {margin-top:24px}
+.menu-body {padding:40px 0 40px 24px;border-left:1px solid #79899838}
+.menu-columns {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.menu-column {padding-inline:16px}
+.menu-column h4 {margin-bottom:24px;color:#998671}
+.menu-link {display:flex;align-items:flex-start;gap:16px;max-width:224px;font-weight:500}
+.menu-link small,.promo small {display:block;font-weight:400;font-size:14px;line-height:1.5;margin-top:4px}
+.menu-link:hover,.mobile-sub a:hover {color:var(--mint)}
+.menu-link+.menu-link {margin-top:32px}
+.promos {display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+.promo {display:flex;flex-direction:column;justify-content:space-between;color:white;border-radius:8px;padding:24px;min-height:154px;background:#111 url('assets/navbar-card-private.jpg') center/cover;font-size:18px}
+.promo:hover {box-shadow:0 0 0 1px var(--mint)}
+.promo+.promo {background-image:url('assets/navbar-card-loyalty.jpg')}
+.promo small {max-width:57%}
+.market {display:flex;gap:10px;align-items:center;padding-block:12px;border-bottom:1px solid #8884}
+.market:hover {color:var(--mint)}
+.market small {display:block;opacity:.75}
+.market span:last-child {margin-left:auto;text-align:right}
+.market span:last-child small {color:#ef7e78}
+.cross {width:24px;height:24px;position:relative}
+.cross::before,.cross::after {content:'';width:20px;height:1.5px;background:currentColor;position:absolute;top:calc(50% - .75px);left:2px;transform:rotate(45deg)}
+.cross::after {transform:rotate(-45deg)}
+#download-popover {position:fixed;z-index:30;box-shadow:0 10px 52px #0003;padding:24px;background:white;display:flex;align-items:center;gap:16px;border-radius:12px;line-height:1.4;font-size:14px;font-weight:500}
+#download-popover>img {margin:-12px}
+#download-popover>div {width:205px}
+#download-popover small {display:block;text-align:center;padding-block:16px}
+.platforms {display:flex;gap:8px;margin-top:18px}
+.platforms a,.direct {flex:1;padding:10px;display:grid;place-items:center;border-radius:6px;border:1px solid var(--line)}
+.platforms a:hover {background:#e9f8f7}
+.direct {color:white;background:var(--ink);font-size:16px}
+.direct:hover {background:#303942}
+#languages {padding:40px;width:min(640px,94vw);max-height:85dvh;color:var(--ink);border:0;border-radius:12px}
+#languages::backdrop {background:#0008;backdrop-filter:blur(8px)}
+#languages .cross {float:right}
+#language-links {display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:24px}
+#language-links a {padding:10px;border-radius:6px}
+#language-links a:hover {background:#e9f8f7}
+.chat {position:fixed;bottom:22px;right:22px;z-index:15;display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:#10191c;border:1px solid #ffffff40;box-shadow:0 4px 16px #001f2526}
+.chat svg {width:30px;height:30px}
+.chat:hover {background:#096e6c}
+@media(max-width:1199px){
+  .nav-buttons button {padding-inline:10px}
+  .nav-actions {gap:14px}
+  .nav-actions .download-toggle {padding-left:14px}
+  .menu-link img {display:none}
+  .menu-column {padding:0}
+  .menu-intro .btn {gap:20px}
+}
+@media(min-width:900px) and (max-width:1050px){
+  .brand {gap:9px}
+  .brand img {width:100px}
+  .brand span {padding-left:9px;font-size:11px}
+  .nav-buttons {font-size:14px}
+  .nav-buttons {left:44%}
+  .nav-actions .register {padding-inline:16px}
+}
+@media(max-width:899px){
+  #app-banner {padding:12px;display:flex;justify-content:center;align-items:center;gap:8px;border-bottom:1px solid #eee;font-size:14px;line-height:1.25}
+  #app-banner .cross {color:#55616c;margin-left:8px}
+  #app-banner .cross::before,#app-banner .cross::after {width:18px;left:3px}
+  #app-banner .app-icon {display:grid;place-items:center;background:var(--ink);width:32px;height:32px;padding:3px;border-radius:6px;flex:none}
+  #app-banner .app-icon img {filter:brightness(0) invert(.85)}
+  #app-banner small {font-size:12px;display:block}
+  #app-banner a {font-size:16px;padding:6px 16px;background:var(--ink);color:white;border-radius:20px;font-weight:500;margin-left:4px}
+  .nav-actions,.nav-buttons {display:none}
+  .brand img {width:104px;height:auto}
+  .brand span {font-size:12px;padding-left:12px}
+  .brand {gap:12px}
+  .bar {padding:12px 16px}
+  #hamburger {display:flex;width:40px;height:40px;justify-content:center}
+  #hamburger.cross::before,#hamburger.cross::after {left:10px}
+  #hamburger.cross img {display:none}
+  .site-header.expanded {position:fixed;top:0;left:0;width:100%}
+  body:has(.expanded) {overflow:hidden}
+  .mobile-item,.mobile-locale {width:100%;text-align:left;padding:16px;display:flex;align-items:center;font-weight:500;gap:8px;border-bottom:1px solid #79899838}
+  .mobile-item::after {content:'';width:10px;height:10px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:-4px 4px 0 auto}
+  .mobile-item[aria-expanded=true]::after {transform:rotate(225deg);margin-top:6px}
+  .mobile-sub {padding:8px 24px 16px;background:#8881}
+  .mobile-sub a {display:block;padding-block:10px}
+  .mobile-auth {display:grid;gap:12px;padding:20px 16px 16px;text-align:center;font-weight:500}
+  .mobile-auth a {padding:12px;border-radius:8px}
+  .mobile-auth a:first-child {color:inherit;background:transparent;border:1px solid #839199}
+  .chat {bottom:14px;right:16px}
+}
+@media(max-width:599px){
+  #app-banner a {margin-left:auto}
+  .chat {width:44px;height:44px}
+  .chat svg {height:28px;width:28px}
+  #languages {padding:24px 16px}
+  #language-links {gap:4px;font-size:14px}
+}
+@media(max-width:360px){
+  #app-banner .cross {margin-left:0;flex:none}
+  #app-banner small {font-size:10px}
+}

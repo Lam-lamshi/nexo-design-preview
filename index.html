@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+  <title>Nexo homepage redesign · Unofficial educational preview</title>
+  <meta name="description" content="An independent front-end design study. This educational preview has no affiliation with Nexo and offers no financial services.">
+  <link rel="icon" href="assets/nexo-logo-small.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+  <aside class="preview-notice" aria-label="About this preview">
+    <strong>For educational purposes only.</strong> This independent design preview is unaffiliated with Nexo.
+  </aside>
+  <aside id="app-banner" aria-label="Nexo app">
+    <button type="button" class="cross" aria-label="Dismiss app banner"></button>
+    <span class="app-icon"><img src="assets/nexo-logo-small.svg" alt=""></span>
+    <span>Nexo App<small>Borrow, earn &amp; exchange crypto</small></span>
+    <a href="https://nexo.com/download-nexo-app">Get</a>
+  </aside>
+  <div id="scrim" hidden></div>
+  <header class="site-header">
+    <nav aria-label="Main navigation">
+      <div class="bar">
+        <a href="#top" aria-label="Nexo homepage preview" class="brand"><img src="assets/icons/logo.svg" width="140" height="28" alt="Nexo"><span>Unofficial demo</span></a>
+        <div class="nav-buttons" id="nav-buttons"></div>
+        <div class="nav-actions">
+          <a class="login" href="#preview-info" aria-haspopup="dialog">Log in</a>
+          <a class="register" href="#preview-info" aria-haspopup="dialog">Sign up</a>
+          <button class="download-toggle" aria-label="Download the Nexo app" aria-expanded="false" aria-controls="download-popover"><img class="icon" src="assets/icons/qr.svg" alt=""></button>
+          <button class="localization" aria-label="Language and region"><img class="icon" src="assets/icons/globe.svg" alt=""></button>
+        </div>
+        <button id="hamburger" aria-expanded="false" aria-label="Open menu" aria-controls="menu-panel"><img class="icon" src="assets/icons/menu.svg" alt=""></button>
+      </div>
+      <div id="menu-panel" hidden></div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="headline">
+      <div class="hero-stage">
+        <picture class="hero-art">
+          <source media="(max-width:599px)" srcset="assets/home-atf_full-mockup-m-us.jpg">
+          <source media="(max-width:899px)" srcset="assets/home-atf_full-mockup-t-us.jpg">
+          <img src="assets/home-atf_full-mockup-d-us.jpg" alt="" fetchpriority="high">
+        </picture>
+        <div class="container hero-copy">
+          <h1 id="headline">Earn, borrow, and<br> spend crypto.<br> <span>All in one place.</span></h1>
+          <div class="hero-intro">
+            <p>Manage your digital assets, earn interest, and access credit from one account.</p>
+            <div class="actions">
+              <a class="btn mint wide" href="#preview-info" aria-haspopup="dialog">Sign up<img class="icon" src="assets/icons/forward.svg" alt=""></a>
+              <button class="square download-toggle" aria-label="Download the Nexo app" aria-expanded="false" aria-controls="download-popover"><img class="icon" src="assets/icons/qr.svg" alt="">Get the app</button>
+              <a class="explore" href="#personal">Explore <span aria-hidden="true">↓</span></a>
+            </div>
+            <a class="offer" href="https://nexo.com/welcome"><img width="28" height="28" src="assets/nexo-token-132x132@2x.png" alt=""><span>Get <strong>Platinum benefits</strong> for 30 days</span><img class="icon" src="assets/icons/external.svg" alt=""></a>
+          </div>
+        </div>
+        <div class="container facts desktop-facts">
+          <div><strong>2018</strong>Founded</div>
+          <div><strong>24/7</strong>Client care</div>
+          <div><strong>$7+ billion</strong>Assets under management</div>
+          <a href="https://www.trustpilot.com/review/nexo.com" class="trust"><strong><span>★</span> Trustpilot</strong>4.4 out of 5</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="block container" id="personal">
+      <h2 class="title">One app for your portfolio.</h2>
+      <div class="grid three products">
+        <a href="https://nexo.com/earn-crypto">
+          <div class="product-image"><img loading="lazy" src="assets/home-usp_visuals-interest-d-ROW.jpg" alt=""></div>
+          <div class="product-info"><div><h3>Grow your savings</h3><p>Open an account and earn up to <strong>15% annually</strong> on your digital assets.</p></div><span class="square"><img class="icon" src="assets/icons/forward.svg" alt=""></span></div>
+        </a>
+        <a href="https://nexo.com/exchange">
+          <div class="product-image"><img loading="lazy" src="assets/home-usp_visuals-exchange-d-ROW.jpg" alt=""></div>
+          <div class="product-info"><div><h3>Manage your assets</h3><p>Exchange <strong>over 100 assets</strong> and unlock liquidity with a crypto-backed Credit Line.</p></div><span class="square"><img class="icon" src="assets/icons/forward.svg" alt=""></span></div>
+        </a>
+        <a href="https://nexo.com/crypto-card">
+          <div class="product-image"><img loading="lazy" src="assets/home-usp_visuals-borrow-d-ROW.jpg" alt=""></div>
+          <div class="product-info"><div><h3>Spend anywhere</h3><p>Spend without selling your digital assets and get up to <strong>2% cashback</strong> with the Nexo Card.</p></div><span class="square"><img class="icon" src="assets/icons/forward.svg" alt=""></span></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="block container medium">
+      <div class="panel ask">
+        <h2>How does Nexo compare?</h2>
+        <p>Ask your preferred assistant to compare crypto savings and credit platforms.</p>
+        <div class="assistants" id="assistants"></div>
+        <a class="btn mint" href="#preview-info" aria-haspopup="dialog">Sign up<img class="icon" src="assets/icons/forward.svg" alt=""></a>
+      </div>
+    </section>
+
+    <section class="block container medium" id="business">
+      <div class="panel enterprise">
+        <div class="intro grid two">
+          <h2>Wealth solutions for private and corporate clients.</h2>
+          <p>Access bespoke services built for those who demand flexibility, discretion, and trust.</p>
+        </div>
+        <div class="grid two services">
+          <a href="https://nexo.com/private-clients">
+            <span class="square"><img class="icon" src="assets/icons/forward.svg" alt=""></span>
+            <img class="large-icon" src="assets/icons/private.svg" alt="">
+            <h3>Bespoke services for your private wealth</h3>
+            <p>Individuals and family offices with $100,000 in digital assets can join Nexo Private for personal onboarding, a dedicated relationship manager, high-limit OTC trading and tailored credit.</p>
+          </a>
+          <a href="https://nexo.com/corporate-account">
+            <span class="square"><img class="icon" src="assets/icons/forward.svg" alt=""></span>
+            <img class="large-icon" src="assets/icons/business.svg" alt="">
+            <h3>Build a digital asset treasury for your business</h3>
+            <p>Manage your company’s holdings with a corporate account that brings together institutional custody, OTC trading and personal support around the clock.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="block container" id="funding">
+      <div class="intro grid two"><h2>Fund your account.</h2><p>Transfer money from a bank account in your name or choose a payment method that suits you.</p></div>
+      <div class="funding-row grid two"><h3><img class="large-icon" src="assets/icons/user.svg" alt="">Crypto-friendly bank transfers</h3><p>Use your own USD, EUR, or GBP account details for transfers to Nexo to help avoid delays and restrictions on third-party payments.</p></div>
+      <div class="funding-row grid two"><h3><img class="large-icon" src="assets/icons/transfers.svg" alt="">Seamless crypto transfers</h3><p>Transfer crypto from a wallet or exchange over more than 20 networks, including Ethereum, Solana and Tron.</p></div>
+      <div class="funding-row grid two"><h3><img class="large-icon" src="assets/icons/instant.svg" alt="">Instant and local payment solutions</h3><p>Pay with Visa, Mastercard, Apple Pay or Google Pay. You can also use local payment options available in your region.</p></div>
+    </section>
+
+    <section class="block container medium" id="loyalty">
+      <div class="panel loyalty">
+        <div class="container grid">
+          <div><img loading="lazy" src="assets/nexo-token-132x132@2x.png" width="120" height="120" alt=""><h2>Nexo Loyalty Program benefits.</h2></div>
+          <div><p>Join Nexo’s Loyalty Program with an account balance above $5,000. Enjoy daily interest earnings, lower borrow rates, crypto cashback on purchases, and many more premium benefits.</p><a class="accent" href="https://nexo.com/loyalty">Read more<img class="icon" src="assets/icons/offer.svg" alt=""></a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block container" id="company">
+      <div class="intro grid two"><h2>Why choose Nexo?</h2><div><p>Nexo gives individuals and businesses a way to manage their digital assets over the long term. The platform combines tools for saving, borrowing, trading and spending with secure infrastructure and personal support. Since 2018, our team has helped clients make the most of their digital assets.</p><a class="btn outline" href="https://nexo.com/about">Read more<img class="icon" src="assets/icons/forward.svg" alt=""></a></div></div>
+      <div class="grid three benefits" id="benefits"></div>
+    </section>
+
+    <section class="block container" aria-label="Client testimonials">
+      <div class="clients">
+        <h2>Serving clients since 2018.</h2>
+        <p>Individuals, businesses, and institutions rely on us to help grow their digital asset portfolios.</p>
+      </div>
+      <div class="slider" aria-roledescription="carousel">
+        <div id="quote" class="grid two" aria-live="polite" aria-atomic="true"></div>
+        <div class="controls">
+          <button class="square" id="prev" aria-label="Previous slide" disabled><img class="icon" src="assets/icons/forward.svg" alt=""></button>
+          <button class="square" id="next" aria-label="Next slide"><img class="icon" src="assets/icons/forward.svg" alt=""></button>
+        </div>
+      </div>
+    </section>
+    <section class="block container">
+      <h2 class="title">Awards and recognitions.</h2>
+      <div id="awards"></div>
+    </section>
+    <section class="block container" id="care">
+      <h2 class="title">What clients say about our support.</h2>
+      <div class="grid three" id="reviews"></div>
+      <button id="more" class="accent" aria-expanded="false" aria-controls="reviews">See more</button>
+    </section>
+    <section class="block container grid two" id="faq">
+      <h2>Frequently<br>asked questions.</h2>
+      <div>
+        <details><summary>How can I create an account on Nexo?</summary><p>Register on Nexo’s official platform, verify your email and follow the identity verification steps. The <a href="https://support.nexo.com/article/how-to-open-create-nexo-account">account setup guide</a> explains the process.</p></details>
+        <details><summary>How do I start earning interest?</summary><p>Check the eligibility requirements in the app, add eligible assets and opt in to <a href="https://nexo.com/earn-crypto">Flexible Savings</a>. Minimum balances and availability vary by region.</p></details>
+        <details><summary>What cryptocurrencies can I buy and hold on Nexo?</summary><p>The platform supports Bitcoin, Ethereum, Solana, USDC and other assets. See the <a href="https://nexo.com/buy-crypto">full asset list</a> for available options.</p></details>
+        <details><summary>How can I open a Credit Line against my digital assets?</summary><p>Eligible assets in your account can serve as collateral. Visit the <a href="https://support.nexo.com/article/nexo-loans-faq">Help Center</a> to review the available borrowing and payout options.</p></details>
+      </div>
+    </section>
+
+    <section class="block closing">
+      <div>
+        <div class="container">
+          <h2>Bring your portfolio together.</h2>
+          <p>Track your balance, manage your savings, and spend with the Nexo Card from one app.</p>
+          <div class="actions">
+            <a class="btn wide" href="#preview-info" aria-haspopup="dialog">Sign up<img class="icon" src="assets/icons/forward.svg" alt=""></a>
+            <button class="square download-toggle" aria-label="Download the Nexo app" aria-expanded="false" aria-controls="download-popover"><img class="icon" src="assets/icons/qr.svg" alt=""></button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container block">
+    <div class="newsletter grid two">
+      <div><h3>Read the latest news and reports from Nexo.</h3>
+        <a class="btn" href="https://nexo.com/blog">Read on nexo.com<img class="icon" src="assets/icons/external.svg" alt=""></a>
+      </div>
+      <div><h3>Download the Nexo app on your mobile device.</h3>
+        <div class="store-links"><img src="assets/download.svg" width="160" height="160" alt="Scan to get the Nexo app"><div>
+          <a href="https://apps.apple.com/us/app/nexo-crypto-wealth-platform/id1455341917"><img src="assets/apple-app-store.svg" alt="Download on the App Store"></a>
+          <a href="https://play.google.com/store/apps/details?id=com.nexowallet"><img src="assets/google-play-store.svg" alt="Get it on Google Play"></a>
+        </div></div>
+      </div>
+    </div>
+    <div class="grid three assurances">
+      <div><img class="large-icon" src="assets/life-buoy-02.svg" alt="">24/7 client care</div>
+      <div><img class="large-icon" src="assets/bank.svg" alt="">Operating since 2018</div>
+      <div><img class="large-icon" src="assets/shield-4.svg" alt="">SOC 2 Type 2 certified</div>
+    </div>
+    <div id="footer-nav"></div>
+    <div class="fineprint" id="preview-info">
+      <p><strong>Unofficial educational preview.</strong> This independent design study uses a snapshot of Nexo’s public homepage. It has no affiliation with Nexo. Product availability, rates, offers, prices and reviews are shown for illustration. Check the official platform for current terms and eligibility in your region. Digital assets involve risk. This page does not provide financial advice or process transactions.</p>
+      <div><strong>© 2018 – 2026 Nexo</strong><a href="#top"><img src="assets/nexo-logo-small.svg" width="36" alt="Back to top"></a></div>
+    </div>
+  </footer>
+  <div id="download-popover" hidden>
+    <img src="assets/download.svg" width="184" height="184" alt="Scan for Nexo’s official download page">
+    <div>Download the Nexo app<div class="platforms"><a href="https://apps.apple.com/us/app/nexo-crypto-wealth-platform/id1455341917"><img src="assets/icons/apple.svg" alt="App Store"></a><a href="https://play.google.com/store/apps/details?id=com.nexowallet"><img src="assets/icons/google.svg" alt="Google Play"></a></div><small>OR</small><a class="direct" href="https://nexo.com/download-nexo-app">Direct download</a></div>
+  </div>
+  <dialog id="languages" aria-labelledby="locale-title"><button class="cross" aria-label="Close" autofocus></button><h3 id="locale-title">Language and region</h3><div id="language-links"></div></dialog>
+  <dialog id="preview-dialog" aria-labelledby="preview-title" aria-describedby="preview-description">
+    <h3 id="preview-title">You’re viewing a design preview</h3>
+    <p id="preview-description">This independent educational demo has no affiliation with Nexo. You can explore the layout here, but you can’t sign in, open an account or make a transaction.</p>
+    <button type="button" class="btn mint" autofocus>Back to preview</button>
+  </dialog>
+  <a class="chat" href="https://support.nexo.com/" aria-label="Open Nexo Help Center" title="Open Nexo Help Center"><svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><path fill="white" d="M20 3C9.9 3 2.5 10 2.5 19c0 4.2 1.8 8 5 11l-3 7 9-3C25 37.2 37.5 30.2 37.5 19 37.5 10 30 3 20 3Z"/><path stroke="#303030" stroke-width="2" stroke-linecap="round" d="M10 14h20m-20 6h16m-16 6h12"/></svg></a>
+</body>
+</html>
